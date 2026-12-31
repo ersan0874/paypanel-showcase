@@ -1,6 +1,6 @@
 <h1 align="center">Central Payment Panel</h1>
 
-<p align="center"><b>Several websites, one bank account — every payment reaches its owning site automatically.</b></p>
+<p align="center"><b>Automatic card-to-card payments for new websites and apps that cannot get a bank payment gateway.</b></p>
 
 ![Payments dashboard](assets/dashboard.jpg)
 
@@ -13,7 +13,7 @@
   <img alt="By Toraj Mohseni" src="https://img.shields.io/badge/by-Toraj%20Mohseni-blue">
 </p>
 
-This panel was built for businesses that run several websites while all the money lands in one bank account. Before it, every site claimed every incoming transfer as its own and payments got mixed up. Now each site reserves a unique coded amount from the panel before checkout; when the bank SMS arrives, the panel reads the code in the amount, knows which site owns the money, and forwards the confirmation only to that site.
+A new website or app usually cannot get a bank payment gateway — it takes licences and time. This panel automates ordinary card-to-card payment: the customer transfers the exact amount and the payment is confirmed with no human in between. Several sites and apps connect at the same time, the panel keeps each one's payments separate, and at month end it reports per site/app.
 
 Built by [Toraj Mohseni](https://torajmohseni.ir) — I design, develop and maintain the panel.
 
@@ -32,10 +32,10 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design, develop and main
 
 ## The problem
 
-- Several websites, one bank account: an incoming transfer does not say which site it belongs to.
-- Each site reads the bank SMS on its own and claims other sites' payments as its own.
-- Personal transfers and customer payments mix together; tracking is manual and error-prone.
-- If a confirmation never reaches the site, the customer has paid but the order stays unconfirmed.
+- A new site has no bank gateway; getting one takes licences and time, and sales should not wait.
+- Manual card-to-card means customers send receipts and someone checks and confirms every transfer by hand.
+- With several sites and apps on one account, nobody knows which transfer belongs to which, and payments mix up.
+- At month end, each site's books are not separate.
 
 ## How it works
 
@@ -60,6 +60,9 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design, develop and main
 | Personal payments separated | Round, uncoded amounts are stored but never sent to any site |
 | Local fallback on each site | If the panel is briefly unreachable, the site mints its own coded amount and sales do not stop |
 | Secure admin sign-in | Password plus Google Authenticator two-factor code; a fully pasted code is accepted |
+
+| Several sites and apps at once | Any number of sites/apps connect to one panel, each one's payments kept separate |
+| Monthly report | A separate month-end report per site/app |
 
 ## What the admin panel can do
 
@@ -111,6 +114,12 @@ flowchart LR
 
 ## FAQ
 
+**Who is it for?**
+New websites and projects that cannot get a bank gateway but want payments confirmed automatically.
+
+**How many sites/apps can connect?**
+Several at the same time; the panel keeps each one's payments separate and gives a separate monthly report for each.
+
 **Why not a payment gateway?**
 For small and new businesses, gateway permits take time. This panel gives automatic confirmation on ordinary card-to-card transfers, with no manual tracking.
 
@@ -129,6 +138,6 @@ This panel works with real money and a real bank account; its code and data stay
 
 ## Order a similar system
 
-If you run several websites or brands and all the money lands in one account, I can build this system for you too, fitted to your own workflow.
+If you have a new site or app and cannot get a bank gateway, I will set this panel up for you so card-to-card payments confirm automatically.
 
 Built by [Toraj Mohseni](https://torajmohseni.ir) — to order, message me from my personal site: [torajmohseni.ir](https://torajmohseni.ir)
