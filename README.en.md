@@ -2,6 +2,8 @@
 
 <p align="center"><b>Several websites, one bank account — every payment reaches its owning site automatically.</b></p>
 
+![Payments dashboard](assets/dashboard.jpg)
+
 <p align="center"><b>English</b> · <a href="README.md">فارسی</a></p>
 
 <p align="center">
@@ -21,6 +23,7 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design, develop and main
 - [How it works](#how-it-works)
 - [Features](#features)
 - [What the admin panel can do](#what-the-admin-panel-can-do)
+- [Gallery](#gallery)
 - [Architecture and technology](#architecture-and-technology)
 - [Status and roadmap](#status-and-roadmap)
 - [FAQ](#faq)
@@ -70,6 +73,18 @@ Built by [Toraj Mohseni](https://torajmohseni.ir) — I design, develop and main
 | Unclaimed payment review | A payment whose customer never completed their details waits for a manual decision |
 | Connected sites management | Sites and their amount codes are managed from the panel |
 | Persian RTL interface | Works on phone and desktop, no special training needed |
+
+## Gallery
+
+Screenshots from a full local run with demo data; no real bank data appears in them.
+
+![Payments dashboard with per-site stats](assets/dashboard.jpg)
+
+![Reserved coded amounts](assets/payments.jpg)
+
+![Connected websites](assets/sites.jpg)
+
+![Mobile view](assets/mobile.jpg)
 
 ## Architecture and technology
 
